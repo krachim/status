@@ -11,10 +11,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.63%",
     "time": 1389,
-    "timeDay": 1615,
-    "timeWeek": 1710,
-    "timeMonth": 1591,
-    "timeYear": 1446,
+    "timeDay": 1231,
+    "timeWeek": 1589,
+    "timeMonth": 1573,
+    "timeYear": 1444,
     "dailyMinutesDown": {
       "2026-04-03": 749,
       "2026-04-04": 1214
@@ -32,10 +32,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 629,
-    "timeDay": 601,
-    "timeWeek": 592,
-    "timeMonth": 599,
-    "timeYear": 627,
+    "timeDay": 477,
+    "timeWeek": 565,
+    "timeMonth": 589,
+    "timeYear": 626,
     "dailyMinutesDown": {
       "2026-07-31": 72,
       "2026-09-18": 15,
@@ -54,10 +54,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 559,
-    "timeDay": 579,
-    "timeWeek": 544,
-    "timeMonth": 505,
-    "timeYear": 561,
+    "timeDay": 334,
+    "timeWeek": 484,
+    "timeMonth": 493,
+    "timeYear": 560,
     "dailyMinutesDown": {
       "2026-07-31": 68
     }
@@ -74,10 +74,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.98%",
     "time": 504,
-    "timeDay": 409,
-    "timeWeek": 442,
-    "timeMonth": 428,
-    "timeYear": 499,
+    "timeDay": 258,
+    "timeWeek": 387,
+    "timeMonth": 409,
+    "timeYear": 497,
     "dailyMinutesDown": {
       "2026-04-18": 30,
       "2026-04-19": 35,
@@ -96,10 +96,10 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
     "time": 857,
-    "timeDay": 1154,
-    "timeWeek": 1040,
-    "timeMonth": 1006,
-    "timeYear": 865,
+    "timeDay": 791,
+    "timeWeek": 973,
+    "timeMonth": 988,
+    "timeYear": 864,
     "dailyMinutesDown": {
       "2026-07-31": 63
     }
@@ -115,11 +115,11 @@
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 580,
-    "timeDay": 589,
-    "timeWeek": 617,
-    "timeMonth": 588,
-    "timeYear": 567,
+    "time": 579,
+    "timeDay": 444,
+    "timeWeek": 577,
+    "timeMonth": 577,
+    "timeYear": 566,
     "dailyMinutesDown": {
       "2026-07-31": 58
     }
